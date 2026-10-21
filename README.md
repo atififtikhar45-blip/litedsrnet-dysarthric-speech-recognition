@@ -1,4 +1,4 @@
-# LiteDSR-Net Reviewer Tests (GPU-First)
+# LiteDSR-Net  (GPU-First)
 
 This repository contains the GPU-first Jupyter notebook used for reviewer-oriented experiments for the manuscript **“An Adaptive Audio-Based Transformer Model with Acoustic Feature Enhancement for Dysarthric Speech Recognition.”** The notebook is designed to run neural training and batched log-Mel spectrogram extraction on CUDA when a compatible GPU environment is available. Audio decoding and voice activity/silence detection remain CPU operations.
 
